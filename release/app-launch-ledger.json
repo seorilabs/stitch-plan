@@ -28,7 +28,7 @@
           ],
           "reviewCadence": "on_change",
           "status": "pass",
-          "value": "확정 필요",
+          "value": "두 스와치로 도안 사이즈별 예상 치수를 비교하고 뜰 단수와 작업 길이를 저장하는 설계 v1",
           "owner": null,
           "evidence": [
             {
@@ -50,7 +50,7 @@
           ],
           "reviewCadence": "once",
           "status": "pass",
-          "value": "확정 필요",
+          "value": "2026-12-07 제품 책임자의 설계 v1 및 Google Play 공개 범위 승인",
           "owner": null,
           "evidence": [
             {
@@ -72,7 +72,7 @@
           ],
           "reviewCadence": "on_change",
           "status": "pass",
-          "value": "확정 필요",
+          "value": "Google Play에서 무료 공개 및 공개판 실행 확인",
           "owner": null,
           "evidence": [
             {
@@ -179,7 +179,7 @@
           ],
           "reviewCadence": "per_release",
           "status": "pass",
-          "value": "확정 필요",
+          "value": "seorilabs/stitch-plan main d1a7a34245fab17d8f5830ea3ba84a9b117bd322",
           "owner": null,
           "evidence": [
             {
@@ -1307,7 +1307,7 @@
           ],
           "reviewCadence": "on_change",
           "status": "pass",
-          "value": "확정 필요",
+          "value": "L3 RN 개발 환경 전체 회귀, 독립 화면 검수 3회, Android 설치 후보와 공개판 검수",
           "owner": null,
           "evidence": [
             {
@@ -1441,7 +1441,7 @@
           ],
           "reviewCadence": "per_release",
           "status": "pass",
-          "value": "확정 필요",
+          "value": "개발 환경에서 스와치 2개와 도안 사이즈 전환, 작업 카드 확인. 합성 예시와 실제 스토어 자산 비교.",
           "owner": null,
           "evidence": [
             {
