@@ -63,7 +63,9 @@ export function parseDecimal(input: string, locale: string): number | null {
   const separator = new Intl.NumberFormat(locale).formatToParts(1.1)
     .find(part => part.type === "decimal")?.value ?? ".";
   const parts = input.trim().split(separator);
-  if (parts.length > 2 || parts.some(part => !/^[0-9]+$/.test(part))) return null;
+  const [whole, fraction] = parts;
+  if (parts.length > 2 || !/^[0-9]*$/.test(whole ?? "") ||
+    (fraction === undefined ? !whole : !/^[0-9]+$/.test(fraction))) return null;
   const value = Number(parts.join("."));
   return Number.isFinite(value) ? value : null;
 }
@@ -71,9 +73,8 @@ export function parseDecimal(input: string, locale: string): number | null {
 export function parseLength(input: string, unit: Unit, locale: string): number | null {
   const value = parseDecimal(input, locale);
   if (value === null) return null;
-  const micrometres = value * MICROMETRES[unit];
-  if (micrometres < MIN_LENGTH || micrometres > MAX_LENGTH) return null;
-  return Math.round(micrometres);
+  const micrometres = Math.round(value * MICROMETRES[unit]);
+  return isLength(micrometres) ? micrometres : null;
 }
 
 export function parseCount(input: string): number | null {
@@ -121,12 +122,23 @@ export function emptyLibrary(): Library {
 
 export const MAX_BACKUP_SIZE = 5 * 1024 * 1024;
 
+function exceedsBackupLimit(raw: string): boolean {
+  if (raw.length > MAX_BACKUP_SIZE) return true;
+  let bytes = 0;
+  for (const char of raw) {
+    const codePoint = char.codePointAt(0)!;
+    bytes += codePoint <= 0x7f ? 1 : codePoint <= 0x7ff ? 2 : codePoint <= 0xffff ? 3 : 4;
+    if (bytes > MAX_BACKUP_SIZE) return true;
+  }
+  return false;
+}
+
 export function encodeBackup(library: Library): string {
   return JSON.stringify(library);
 }
 
 export function decodeBackup(raw: string): Library {
-  if (raw.length > MAX_BACKUP_SIZE) throw new BackupError("invalid");
+  if (exceedsBackupLimit(raw)) throw new BackupError("invalid");
   let value: unknown;
   try {
     value = JSON.parse(raw);

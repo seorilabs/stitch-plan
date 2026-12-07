@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   buildPlan, compareSizes, decodeBackup, emptyLibrary, encodeBackup, mergeBackup,
-  parseCount, parseLength, precision, workingLength,
+  MAX_BACKUP_SIZE, parseCount, parseLength, precision, workingLength,
   type Comparison, type Swatch,
 } from "../src/stitch-plan";
 
@@ -26,6 +26,9 @@ describe("measurement", () => {
     expect(parseLength("1.234,5", "cm", "de")).toBeNull();
     expect(parseLength("1e2", "cm", "en")).toBeNull();
     expect(parseLength("0", "cm", "en")).toBeNull();
+    expect(parseLength(".5", "in", "en")).toBe(12_700);
+    expect(parseLength(",5", "cm", "de")).toBe(5_000);
+    expect(parseLength("0.03937", "in", "en")).toBe(1000);
     expect(parseLength("0.0999", "cm", "en")).toBeNull();
     expect(parseLength("1000.001", "cm", "en")).toBeNull();
     expect(parseCount("1.5")).toBeNull();
@@ -75,6 +78,12 @@ describe("backup", () => {
     const { id, ...rest } = swatch;
     expect(mergeBackup(library, { ...emptyLibrary(), swatches: [{ ...rest, id }] })).toEqual(library);
   });
+  it("limits backups by UTF-8 bytes so exported and imported limits agree", () => {
+    const oversized = JSON.stringify({ ...emptyLibrary(), padding: "한".repeat(Math.ceil(MAX_BACKUP_SIZE / 3)) });
+    expect(oversized.length).toBeLessThan(MAX_BACKUP_SIZE);
+    expect(() => decodeBackup(oversized)).toThrow();
+  });
+
   it("rejects tampered values, references and versions before adding anything", () => {
     expect(() => decodeBackup("{")).toThrow();
     expect(() => decodeBackup(encodeBackup({ ...library, version: 2 } as never))).toThrow();
