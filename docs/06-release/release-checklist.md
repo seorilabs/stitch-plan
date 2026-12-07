@@ -1,11 +1,12 @@
-# 릴리즈 체크리스트
+# Google Play 출시 체크리스트
 
-- [ ] `pnpm run init:app`으로 slug·앱 이름·패키지명 치환 완료
-- [ ] 제품 전용 아이콘(`icon.png`, `adaptive-icon.png`)과 스플래시(`splash-icon.png`) 교체 완료
-- [ ] 스타터 `App.tsx`를 제품 고유 UI·도메인 로직으로 완전 교체(기존 사내 앱과 독립된 화면·구조 확인)
-- [ ] 15개 언어 번역 키 및 스토어 ASO 문구(제목 30자·짧은 설명 80자·전체 설명 4,000자) 검수 완료
-- [ ] `pnpm run check` 및 `pnpm run check:release` 통과
-- [ ] `apps/mobile` 개발 빌드에서 테스트 광고(배너·전면·보상형·App Open) 및 UMP 동의·백업·전체 삭제 동작 확인
-- [ ] GitHub `google-play` Environment Secret(업로드 키스토어) 및 Repository Variables(WIF·실운영 AdMob ID) 등록
-- [ ] Play Console에서 대상 계정(`5547060480954653351`) 신원 인증 및 앱 생성 상태 readback 확인
-- [ ] `Initialize Release Version Ledger` → `Release Tag` → `Deploy Google Play` 순으로 AAB 업로드 및 내부 테스트 확인
+승인된 [첫 버전 설계](../design/2026-12-07-stitch-plan-v1/design.md)에 따라 Google Play 공개와 공개판 실행을 확인한다.
+
+- [ ] 정적 검사, L3 개발 회귀와 독립 화면 검수 세 회차의 후보 근거를 고정한다.
+- [ ] 등록용 문구 15개 언어와 실제 실행 화면을 읽고 등록 규격을 검사한다.
+- [ ] 한국어와 영어 개인정보처리방침이 공개 링크에서 열리는지 확인한다.
+- [ ] Seori Apps 계정에서 새 패키지, 광고, 데이터 보안, 콘텐츠 등급과 대상 지역을 확인한다.
+- [ ] 앱 전용 업로드 키, 운영 광고 배너, 동의 양식과 공유 게시 권한을 확인한다.
+- [ ] 중앙 빌드 전 검증을 실행한 뒤 버전 원장 초기화, 태그, 서명 AAB 및 내부 트랙을 확인한다.
+- [ ] 승인된 Android 설치본에서 시작 화면, SQLite 재실행, 파일 가져오기와 공유, Google 동의와 테스트 배너를 확인한다.
+- [ ] 2027년 1월 이후 첫 가용 공개 순서에서 중앙 출시 전 검증, 심사, 공개 상태와 실제 실행을 확인한다.
