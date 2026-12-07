@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "features": [
+    {"id": "swatch-entry-and-library", "core": true, "paths": ["apps/mobile/src/Swatches.tsx", "apps/mobile/src/forms.ts"]},
+    {"id": "pattern-size-comparison", "core": true, "paths": ["packages/product-core/src/stitch-plan.ts", "apps/mobile/src/ComparisonScreens.tsx", "apps/mobile/src/forms.ts"]},
+    {"id": "working-length-calculation", "core": true, "paths": ["packages/product-core/src/stitch-plan.ts", "apps/mobile/src/ComparisonScreens.tsx"]},
+    {"id": "saved-plans-and-resume", "core": true, "paths": ["apps/mobile/src/useSession.ts", "apps/mobile/src/App.tsx", "packages/product-core/src/stitch-plan.ts"]},
+    {"id": "native-sqlite-and-file-backup", "core": true, "foundation": true, "paths": ["apps/mobile/src/platform/runtime.native.tsx", "apps/mobile/src/useSession.ts", "packages/product-core/src/stitch-plan.ts"]},
+    {"id": "startup-and-localization", "core": true, "foundation": true, "paths": ["apps/mobile/app.config.ts", "apps/mobile/assets/**", "apps/mobile/src/i18n/**", "apps/mobile/index.ts"]},
+    {"id": "admob-consent-and-library-banner", "core": false, "foundation": true, "paths": ["apps/mobile/src/platform/runtime.native.tsx", "apps/mobile/src/App.tsx", "apps/mobile/app.config.ts"]}
+  ]
+}

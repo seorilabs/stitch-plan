@@ -1,0 +1,74 @@
+{
+  "out_dir": "play-store",
+  "items": [
+    {
+      "id": "icon",
+      "kind": "icon",
+      "path": "images/icon.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "graphic",
+      "kind": "feature-graphic",
+      "path": "images/feature-graphic.png",
+      "width": 1024,
+      "height": 500
+    },
+    {
+      "id": "01-home",
+      "kind": "phone",
+      "path": "screenshots/phone/01-home.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "02-comparison",
+      "kind": "phone",
+      "path": "screenshots/phone/02-comparison.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "03-plan",
+      "kind": "phone",
+      "path": "screenshots/phone/03-plan.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "tablet-7-comparison",
+      "kind": "tablet-7",
+      "path": "screenshots/tablet-7/comparison.png",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "id": "tablet-7-working-length",
+      "kind": "tablet-7",
+      "path": "screenshots/tablet-7/working-length.png",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "id": "tablet-10-comparison",
+      "kind": "tablet-10",
+      "path": "screenshots/tablet-10/comparison.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "tablet-10-working-length",
+      "kind": "tablet-10",
+      "path": "screenshots/tablet-10/working-length.png",
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "rules": [
+    {
+      "kind": "phone",
+      "min": 2
+    }
+  ]
+}

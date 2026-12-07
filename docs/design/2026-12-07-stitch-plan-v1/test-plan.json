@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "level": "L3",
+  "baseline": null,
+  "changedFeatures": [
+    "swatch-entry-and-library",
+    "pattern-size-comparison",
+    "working-length-calculation",
+    "saved-plans-and-resume",
+    "native-sqlite-and-file-backup",
+    "startup-and-localization",
+    "admob-consent-and-library-banner"
+  ],
+  "environments": ["dev"],
+  "redesign": true,
+  "foundationRerun": true,
+  "floorOverrides": [],
+  "release": {
+    "markets": ["google-play"],
+    "until": "public",
+    "rollout": 1
+  }
+}

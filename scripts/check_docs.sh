@@ -11,7 +11,7 @@ required_files=(
   "docs/05-markets/analytics-and-firebase.md"
   "docs/06-release/release-checklist.md"
   "play-store/google-play.config.example.json"
-  "play-store/locales/en-US.json"
+  "play-store/google-play.config.json"
 )
 
 for file in "${required_files[@]}"; do

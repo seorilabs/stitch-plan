@@ -1,0 +1,102 @@
+{
+  "developerAccountRole": "legacy_personal_ad_portfolio",
+  "expectedDeveloperAccountId": "5547060480954653351",
+  "packageName": "com.seorilabs.stitchplan",
+  "appType": "app",
+  "freeOrPaid": "free",
+  "defaultLanguage": "en-US",
+  "contactEmail": "cs@seorilabs.com",
+  "contactWebsite": "https://www.seorilabs.com",
+  "privacyPolicyUrl": "https://www.seorilabs.com/apps/stitch-plan/privacy/",
+  "monetization": {
+    "playBilling": false,
+    "ads": true,
+    "adNetwork": "Google AdMob",
+    "umpConsent": true
+  },
+  "release": {
+    "track": "internal",
+    "artifact": "apps/mobile/android/app/build/outputs/bundle/release/app-release.aab",
+    "releaseNotes": {
+      "en-US": "Compare pattern sizes with your own swatches, calculate a working length, and save your plans offline.",
+      "ko-KR": "직접 잰 시험편으로 도안 사이즈와 작업 중 길이를 비교하고 계획을 오프라인으로 저장하세요."
+    }
+  },
+  "storeListing": {
+    "appName": {
+      "en-US": "Stitch Plan: Knitting Gauge",
+      "ko-KR": "스티치 플랜: 뜨개 게이지",
+      "ja-JP": "Stitch Plan：編み物ゲージ",
+      "de-DE": "Stitch Plan: Maschenprobe",
+      "fr-FR": "Stitch Plan : jauge tricot",
+      "es-ES": "Stitch Plan: muestra de punto",
+      "pt-BR": "Stitch Plan: amostra de tricô",
+      "it-IT": "Stitch Plan: campione maglia",
+      "nl-NL": "Stitch Plan: proeflapjes",
+      "pl-PL": "Stitch Plan: próbka ściegu",
+      "tr-TR": "Stitch Plan: örgü ölçüsü",
+      "id": "Stitch Plan: ukuran rajut",
+      "vi": "Stitch Plan: cỡ mẫu đan",
+      "zh-CN": "Stitch Plan：编织小样",
+      "zh-TW": "Stitch Plan：編織試織片"
+    },
+    "shortDescription": {
+      "en-US": "Compare knitting sizes using your swatches and plan how many rows to knit.",
+      "ko-KR": "뜨개 시험편으로 완성 치수를 비교하고 필요한 코 수와 단수를 저장하세요.",
+      "ja-JP": "試し編みから仕上がり寸法を比べ、目数と段数を決められます。",
+      "de-DE": "Größen mit Maschenproben vergleichen und Reihen fürs Stricken berechnen.",
+      "fr-FR": "Comparez les tailles avec vos échantillons et calculez les rangs à tricoter.",
+      "es-ES": "Compara tallas con tus muestras y calcula cuántas vueltas debes tejer.",
+      "pt-BR": "Compare tamanhos com suas amostras e calcule quantas carreiras tricotar.",
+      "it-IT": "Confronta le taglie con i tuoi campioni e calcola quanti ferri lavorare.",
+      "nl-NL": "Vergelijk breimaten met proeflapjes en bereken hoeveel toeren je breit.",
+      "pl-PL": "Porównaj rozmiary na podstawie próbek i oblicz liczbę rzędów.",
+      "tr-TR": "Örgü örnekleriyle bedenleri karşılaştır ve kaç sıra öreceğini hesapla.",
+      "id": "Bandingkan ukuran rajut dengan sampel dan hitung baris yang dibutuhkan.",
+      "vi": "So sánh cỡ bằng mẫu thử và tính số hàng cần đan.",
+      "zh-CN": "按小样尺寸比较图解尺码，计算所需的针数、行数与编织时长度。",
+      "zh-TW": "用試織片比較織圖尺寸，計算所需針數、行數及編織時長度。"
+    },
+    "fullDescription": {
+      "en-US": "Enter the stitch counts from your pattern and measure one or two swatches. Compare estimated finished widths or circumferences for the same straight section. Pick the size and swatch you want to use, then see how many rows or rounds to knit and the approximate length on the needles. Save plans and reuse swatch measurements. Calculations and saved work are available offline. Export your library as a backup file.",
+      "ko-KR": "도안의 코 수와 한두 장의 시험편을 입력해 같은 구간의 예상 완성 너비나 둘레를 비교하세요. 도안 사이즈와 시험편을 고르면 뜰 단수와 작업 중 예상 길이가 나옵니다. 측정값과 계획을 기기에 저장해 오프라인으로 다시 보고, 백업 파일로 내보낼 수 있습니다.",
+      "ja-JP": "編み図の目数と一つか二つの試し編みを入力し、同じ区間の幅や周囲の仕上がりを比べます。サイズと試し編みを選ぶと、編む段数と途中の長さの目安がわかります。測定値とプランはオフラインで開けます。バックアップをファイルに書き出せます。",
+      "de-DE": "Gib die Maschenzahlen deiner Anleitung und ein oder zwei Maschenproben ein. Vergleiche die geschätzte fertige Breite oder den Umfang eines geraden Abschnitts. Wähle eine Größe und eine Probe. Der Plan zeigt die Reihen oder Runden und die voraussichtliche Länge auf der Nadel. Deine Proben und Pläne bleiben offline nutzbar und lassen sich als Sicherungsdatei exportieren.",
+      "fr-FR": "Saisissez le nombre de mailles du patron et un ou deux échantillons. Comparez la largeur ou le tour fini estimé d’une section droite. Choisissez une taille et un échantillon pour obtenir le nombre de rangs ou de tours et la longueur approximative sur les aiguilles. Gardez les mesures et les plans hors ligne et exportez une sauvegarde.",
+      "es-ES": "Introduce los puntos del patrón y las medidas de una o dos muestras. Compara la anchura o el contorno final de un tramo recto. Elige una talla y una muestra para ver cuántas vueltas tejer y la longitud aproximada en las agujas. Guarda las muestras y los planes para consultarlos sin conexión. Puedes exportar una copia.",
+      "pt-BR": "Informe os pontos da receita e as medidas de uma ou duas amostras. Compare a largura ou a circunferência final estimada de um trecho reto. Escolha o tamanho e a amostra para calcular as carreiras ou voltas e o comprimento aproximado nas agulhas. Consulte amostras e planos offline e exporte um arquivo de backup.",
+      "it-IT": "Inserisci le maglie dello schema e le misure di uno o due campioni. Confronta la larghezza o circonferenza finale stimata di un tratto diritto. Scegli taglia e campione per vedere i ferri o giri e la lunghezza approssimativa sui ferri. Salva campioni e piani per consultarli offline. Puoi esportare un backup.",
+      "nl-NL": "Voer de stekenaantallen in je patroon in en meet een of twee proeflapjes. Vergelijk de geschatte breedte of omtrek van een recht stuk. Kies een maat en een proeflapje om de toeren of rondes en de lengte op de naald te zien. Bekijk je maten en plannen offline en exporteer een back-up.",
+      "pl-PL": "Wpisz liczby oczek ze wzoru i pomiary jednej lub dwóch próbek. Porównaj przewidywaną szerokość albo obwód prostego odcinka. Wybierz rozmiar i próbkę, aby zobaczyć liczbę rzędów lub okrążeń i przewidywaną długość na drutach. Zapisuj próbki i plany offline oraz eksportuj kopię zapasową.",
+      "tr-TR": "Tarifteki ilmek sayılarını ve bir veya iki örneğin ölçülerini gir. Düz bir bölümün tahmini bitmiş enini veya çevresini karşılaştır. Bir beden ve örnek seçip sıra veya tur sayısını ve şişteki yaklaşık boyu gör. Kayıtlarına çevrimdışı ulaş, istersen dosya olarak yedek al.",
+      "id": "Masukkan jumlah tusuk pada pola serta ukuran satu atau dua sampel. Bandingkan perkiraan lebar atau lingkar akhir bagian yang lurus. Pilih ukuran dan sampel untuk melihat jumlah baris atau putaran serta perkiraan panjang pada jarum. Buka kembali rencana dan sampel secara offline atau ekspor file cadangan.",
+      "vi": "Nhập số mũi trong mẫu đan và số đo của một hoặc hai mẫu thử. So sánh chiều rộng hoặc chu vi hoàn thiện ước tính cho một đoạn thẳng. Chọn cỡ và mẫu thử để xem số hàng hoặc vòng cần đan cùng chiều dài gần đúng trên kim. Xem số đo và kế hoạch khi ngoại tuyến hoặc xuất bản sao lưu.",
+      "zh-CN": "输入图解针数以及一到两片小样的测量值，比较同一直段的预计成品宽度或周长。选择尺码和小样，查看需要织的行数或圈数，以及在针上的预计长度。可离线查看保存的小样和计划，也可以导出备份文件。",
+      "zh-TW": "輸入織圖針數及一到兩片試織片的測量值，比較同一直段預估完成的寬度或周長。選擇尺寸和試織片，查看要織的行數或圈數，以及在針上的預估長度。可離線查看儲存的試織片和計畫，也可匯出備份檔。"
+    }
+  },
+  "assets": {
+    "playIcon": "play-store/images/icon.png",
+    "featureGraphic": "play-store/images/feature-graphic.png",
+    "phoneScreenshots": [
+      "play-store/screenshots/phone/02-comparison.png",
+      "play-store/screenshots/phone/03-plan.png",
+      "play-store/screenshots/phone/01-home.png"
+    ],
+    "sevenInchTabletScreenshots": [
+      "play-store/screenshots/tablet-7/comparison.png",
+      "play-store/screenshots/tablet-7/working-length.png"
+    ],
+    "tenInchTabletScreenshots": [
+      "play-store/screenshots/tablet-10/comparison.png",
+      "play-store/screenshots/tablet-10/working-length.png"
+    ]
+  },
+  "contentDeclarations": {
+    "dataSafety": "확정 필요",
+    "contentRating": "확정 필요",
+    "targetAudience": "general-audience-not-children",
+    "ads": "yes",
+    "koreaDistribution": "yes"
+  }
+}
