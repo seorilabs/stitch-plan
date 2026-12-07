@@ -13,7 +13,7 @@
   },
   "ledger": {
     "createdAt": "2026-12-07T15:01:27Z",
-    "updatedAt": "2026-12-07T15:01:27Z",
+    "updatedAt": "2026-12-07T15:58:22Z",
     "currentReleaseLedger": null
   },
   "sections": {
@@ -27,14 +27,20 @@
             "all"
           ],
           "reviewCadence": "on_change",
-          "status": "pending",
+          "status": "pass",
           "value": "확정 필요",
           "owner": null,
-          "evidence": [],
-          "checkedAt": null,
+          "evidence": [
+            {
+              "kind": "repo",
+              "ref": "https://github.com/seorilabs/stitch-plan/blob/d1a7a34245fab17d8f5830ea3ba84a9b117bd322/docs/design/2026-12-07-stitch-plan-v1/design.md",
+              "observedAt": "2026-12-07T15:58:22Z"
+            }
+          ],
+          "checkedAt": "2026-12-07T15:58:22Z",
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "2026-12-07 설계 v1 승인 및 저장소 반영."
         },
         {
           "id": "governance.planning_approval",
@@ -43,14 +49,20 @@
             "all"
           ],
           "reviewCadence": "once",
-          "status": "pending",
+          "status": "pass",
           "value": "확정 필요",
           "owner": null,
-          "evidence": [],
-          "checkedAt": null,
+          "evidence": [
+            {
+              "kind": "repo",
+              "ref": "https://github.com/seorilabs/stitch-plan/blob/d1a7a34245fab17d8f5830ea3ba84a9b117bd322/docs/design/2026-12-07-stitch-plan-v1/design.md",
+              "observedAt": "2026-12-07T15:58:22Z"
+            }
+          ],
+          "checkedAt": "2026-12-07T15:58:22Z",
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "2026-12-07 이 Codex 채팅에서 제품 책임자 승인. 승인 범위는 고정 설계와 테스트 계획에 기록했다."
         },
         {
           "id": "governance.market_scope",
@@ -59,14 +71,20 @@
             "all"
           ],
           "reviewCadence": "on_change",
-          "status": "pending",
+          "status": "pass",
           "value": "확정 필요",
           "owner": null,
-          "evidence": [],
-          "checkedAt": null,
+          "evidence": [
+            {
+              "kind": "repo",
+              "ref": "https://github.com/seorilabs/stitch-plan/blob/d1a7a34245fab17d8f5830ea3ba84a9b117bd322/docs/design/2026-12-07-stitch-plan-v1/design.md",
+              "observedAt": "2026-12-07T15:58:22Z"
+            }
+          ],
+          "checkedAt": "2026-12-07T15:58:22Z",
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "Google Play 공개 및 공개판 확인 승인을 받았다. iOS는 90일 선별 이후 검토한다."
         },
         {
           "id": "governance.countries_pricing_rollout",
@@ -160,14 +178,20 @@
             "all"
           ],
           "reviewCadence": "per_release",
-          "status": "pending",
+          "status": "pass",
           "value": "확정 필요",
           "owner": null,
-          "evidence": [],
-          "checkedAt": null,
+          "evidence": [
+            {
+              "kind": "repo",
+              "ref": "https://github.com/seorilabs/stitch-plan/commit/d1a7a34245fab17d8f5830ea3ba84a9b117bd322",
+              "observedAt": "2026-12-07T15:58:22Z"
+            }
+          ],
+          "checkedAt": "2026-12-07T15:58:22Z",
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "공개 저장소를 생성했다. PR #2에서 승인 설계와 검수한 소스를 기본 브랜치에 반영했다."
         },
         {
           "id": "identity.android_package",
@@ -183,7 +207,7 @@
           "checkedAt": null,
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "Play Console에서 사용할 수 있는 패키지로 표시했다. 신규 앱 소유권 등록은 수출 선언 확인 대기."
         },
         {
           "id": "identity.ios_bundle",
@@ -231,7 +255,7 @@
           "checkedAt": null,
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "Seori Apps 개인 개발자 계정과 ID 5547060480954653351 경로 확인. 패키지 소유권 등록 전."
         },
         {
           "id": "identity.apple_account",
@@ -327,7 +351,7 @@
           "checkedAt": null,
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "공식 사이트의 앱 전용 개인정보처리방침 PR #159 검사는 통과했고 병합과 공개 확인이 남았다."
         },
         {
           "id": "identity.credential_catalog",
@@ -343,7 +367,7 @@
           "checkedAt": null,
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "공용 Play Publisher가 활성이고 앱 전용 업로드 키가 미등록이다."
         }
       ]
     },
@@ -1282,14 +1306,20 @@
             "all"
           ],
           "reviewCadence": "on_change",
-          "status": "pending",
+          "status": "pass",
           "value": "확정 필요",
           "owner": null,
-          "evidence": [],
-          "checkedAt": null,
+          "evidence": [
+            {
+              "kind": "repo",
+              "ref": "https://github.com/seorilabs/stitch-plan/blob/d1a7a34245fab17d8f5830ea3ba84a9b117bd322/docs/design/2026-12-07-stitch-plan-v1/design.md",
+              "observedAt": "2026-12-07T15:58:22Z"
+            }
+          ],
+          "checkedAt": "2026-12-07T15:58:22Z",
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "L3 개발 검수, Android 네이티브 시험, 공개 확인을 설계 인수조건에 적었다."
         },
         {
           "id": "qa.artifact_identity",
@@ -1305,7 +1335,7 @@
           "checkedAt": null,
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "최종 Android JavaScript 번들 export까지 완료했다. 출시 서명 AAB는 생성 전이다."
         },
         {
           "id": "qa.device_matrix",
@@ -1321,7 +1351,7 @@
           "checkedAt": null,
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "후보 Play 내부판, 기기 승인 및 네이티브 실행이 남았다."
         },
         {
           "id": "qa.critical_flow",
@@ -1410,14 +1440,20 @@
             "all"
           ],
           "reviewCadence": "per_release",
-          "status": "pending",
+          "status": "pass",
           "value": "확정 필요",
           "owner": null,
-          "evidence": [],
-          "checkedAt": null,
+          "evidence": [
+            {
+              "kind": "repo",
+              "ref": "https://github.com/seorilabs/stitch-plan/pull/2",
+              "observedAt": "2026-12-07T15:58:22Z"
+            }
+          ],
+          "checkedAt": "2026-12-07T15:58:22Z",
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "Expo Web 독립 검수 3회와 실제 화면 비교를 마쳤다. Android 후보에서 시작 화면과 OS 연동 검수는 별도다."
         },
         {
           "id": "qa.performance_accessibility",
