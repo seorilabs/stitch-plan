@@ -93,9 +93,9 @@
     ]
   },
   "contentDeclarations": {
-    "dataSafety": "확정 필요",
-    "contentRating": "확정 필요",
-    "targetAudience": "general-audience-not-children",
+    "dataSafety": "Google Play Console saved disclosure for Google Mobile Ads SDK 25.5.0: approximate location, app interactions, crash logs, diagnostics and device identifiers",
+    "contentRating": "IARC saved in Google Play Console: ESRB Everyone, PEGI 3, Korea ages 3+",
+    "targetAudience": "18+",
     "ads": "yes",
     "koreaDistribution": "yes"
   }

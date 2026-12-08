@@ -200,14 +200,20 @@
             "google_play"
           ],
           "reviewCadence": "on_change",
-          "status": "pending",
-          "value": "확정 필요",
+          "status": "pass",
+          "value": "com.seorilabs.stitchplan / Seori Apps (5547060480954653351)",
           "owner": null,
-          "evidence": [],
-          "checkedAt": null,
+          "evidence": [
+            {
+              "kind": "console",
+              "ref": "https://play.google.com/console/u/0/developers/5547060480954653351/app/4973233979619323831/app-dashboard",
+              "observedAt": "2026-12-08T01:23:23Z"
+            }
+          ],
+          "checkedAt": "2026-12-08T01:23:23Z",
           "reviewBy": null,
           "blocker": null,
-          "notes": "Play Console에서 사용할 수 있는 패키지로 표시했다. 신규 앱 소유권 등록은 수출 선언 확인 대기."
+          "notes": "미국 수출 확인 후 Google Play 앱을 생성하고 대상 계정과 앱을 대조했다."
         },
         {
           "id": "identity.ios_bundle",
@@ -1174,13 +1180,19 @@
           ],
           "reviewCadence": "per_release",
           "status": "pending",
-          "value": "확정 필요",
+          "value": "데이터 보안, 앱 액세스, 광고, 대상 연령 및 콘텐츠 등급 저장 및 도구 카테고리 저장",
           "owner": null,
-          "evidence": [],
-          "checkedAt": null,
+          "evidence": [
+            {
+              "kind": "console",
+              "ref": "https://play.google.com/console/u/0/developers/5547060480954653351/app/4973233979619323831/app-dashboard",
+              "observedAt": "2026-12-08T01:23:23Z"
+            }
+          ],
+          "checkedAt": "2026-12-08T01:23:23Z",
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "Google Play 앱 대시보드에서 저장한 콘텐츠 신고를 확인했다. 운영 트랙 국가와 지역 범위는 공개 전 다시 확인한다."
         },
         {
           "id": "policy.apple_declarations",
@@ -1328,14 +1340,25 @@
             "all"
           ],
           "reviewCadence": "per_release",
-          "status": "pending",
-          "value": "확정 필요",
+          "status": "pass",
+          "value": "v1.0.0 (코드 1), 845e51d, AAB SHA-256 1ef77236b441517e6f168c12fcca0a2998c58bae84027576182f1b6fc564c846",
           "owner": null,
-          "evidence": [],
-          "checkedAt": null,
+          "evidence": [
+            {
+              "kind": "ci",
+              "ref": "https://github.com/seorilabs/stitch-plan/actions/runs/47959613428",
+              "observedAt": "2026-12-08T01:23:23Z"
+            },
+            {
+              "kind": "console",
+              "ref": "https://play.google.com/console/u/0/developers/5547060480954653351/app/4973233979619323831/tracks/internal-testing",
+              "observedAt": "2026-12-08T01:23:23Z"
+            }
+          ],
+          "checkedAt": "2026-12-08T01:23:23Z",
           "reviewBy": null,
           "blocker": null,
-          "notes": "최종 Android JavaScript 번들 export까지 완료했다. 출시 서명 AAB는 생성 전이다."
+          "notes": "중앙 서명 빌드와 Play API의 저장 AAB 해시를 대조하고 버전 코드 1의 배포 APK 생성 상태를 확인했다."
         },
         {
           "id": "qa.device_matrix",
