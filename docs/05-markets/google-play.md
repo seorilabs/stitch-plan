@@ -1,8 +1,7 @@
 # Stitch Plan Google Play 준비 상태
 
-- 개발자 계정은 Seori Apps 개인 계정 `5547060480954653351`이다. 2026-12-08 계정과 앱 생성 양식을 열고 `com.seorilabs.stitchplan`이 사용 가능하다는 표시를 확인했다. 앱 생성에 필요한 미국 수출 선언은 제품 책임자의 확인 대기다.
-- 무료 앱과 보관함 Google AdMob 배너가 출시 범위다. 스토어 제목, 소개와 이미지의 정본은 [Google Play 설정](../../play-store/google-play.config.json)이다.
-- [앱 전용 개인정보처리방침 PR](https://github.com/seorilabs/seorilabs-official/pull/159)은 최신 정적 검사를 통과했고 병합 승인을 기다린다. 고객지원은 `cs@seorilabs.com`이다.
-- 데이터 보안·콘텐츠 등급은 앱을 생성한 뒤 실제 SDK와 앱 동작을 기준으로 신고한다. 측정값과 계획은 기기에 저장하고 Google Mobile Ads SDK의 광고 데이터 항목을 신고한다.
-- 등록된 공용 Play 게시자를 재사용한다. 앱 전용 업로드 키는 미등록이며 생성과 복구 가능 백업 승인 대기다.
-- [독립 개발 검수](../qa/2026-12-08-development-review.md)는 완료했다. Play 내부 테스트용 서명 AAB, 실제 Android 검수, 심사와 공개판 확인이 남았다. 공개 목표는 2027년 1월 이후 첫 가용 순서다.
+- Seori Apps 개인 계정 `5547060480954653351`에서 무료 Android 앱 `com.seorilabs.stitchplan`을 만들었다. 미국 수출 확인을 마쳤으며 Google Play 초안에 미국 영어를 기본으로 설정했다. [Play 대시보드](https://play.google.com/console/u/0/developers/5547060480954653351/app/4973233979619323831/app-dashboard)
+- 15개 언어의 스토어 문구와 이미지 9개를 Play API로 대조했다. 로그인·결제 제한 없이 모든 기능을 사용할 수 있으며 정부·금융·건강 기능 없이 보관함에 AdMob 배너를 표시한다. 스토어 카테고리는 도구이며 대상 연령은 만 18세 이상이다. 저장한 콘텐츠 등급은 북미 전체이용가, 유럽 PEGI 3, 한국 3세 이상이다. [등록정보 설정](../../play-store/google-play.config.json)
+- 사용자가 입력한 뜨개 기록을 기기에 저장한다. 데이터 보안에 Google Mobile Ads SDK 25.5.0의 대략적인 위치, 앱 상호작용, 비정상 종료 로그, 진단 정보, 기기 식별자와 전송 암호화를 신고했다. 한국어·영어 개인정보처리방침을 공개했고 Play에 한국어 페이지 주소를 저장했다. [한국어 정책](https://www.seorilabs.com/apps/stitch-plan/privacy/) · [영어 정책](https://www.seorilabs.com/en/apps/stitch-plan/privacy/) · [Google SDK 공개 자료](https://developers.google.com/admob/android/privacy/play-data-disclosure)
+- 앱 전용 업로드 키는 로컬과 BeeStation 암호화 백업에서 각각 복원 검증하고 저장소의 Play 환경에 연결했다. Stitch Plan AdMob 배너와 유럽 동의 메시지를 설정했다. 메시지에 직접 거부 버튼을 켜고 앱별 게시 상태를 확인했다.
+- `v1.0.0` 버전 코드 1의 소스는 `845e51d313b171f69063ae1af0b42422315106a6`이다. 독립 개발 회귀와 중앙 검증 후 서명 AAB를 만들었다. Play 내부 테스트 업로드 후 코드 1, AAB 해시 일치, Play 배포용 APK 생성을 확인했다. 실제 Android 검수, 심사와 공개 상태는 출시 이슈에서 추적한다. 공개 목표는 2027년 1월 이후 첫 가용 순서다. [개발 검수](../qa/2026-12-08-development-review.md) · [서명 빌드](https://github.com/seorilabs/stitch-plan/actions/runs/47959613428) · [출시 이슈](https://github.com/seorilabs/stitch-plan/issues/1)
